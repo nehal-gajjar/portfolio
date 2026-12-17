@@ -1,24 +1,25 @@
-# Nehal Gajjar — Developer Portfolio
+# Nehal Gajjar — Data Migration Engineer Portfolio
 
-A responsive personal portfolio website built with HTML, CSS and JavaScript.
+Responsive personal portfolio built with HTML, CSS and JavaScript.
+
+## Resume-aligned profile
+- Data Migration Engineer | SQL | Python | Odoo Developer
+- Ahmedabad, Gujarat, India
+- 3+ years of professional experience
+- Aktiv Software: Software Engineer (Dec 2024–Present)
+- Ascetic Business Solutions LLP: Junior Software Engineer (Dec 2022–Dec 2024)
+- Creart Solutions Pvt Ltd: Python Intern (2021–2022)
+- Skills: Data mapping, ETL, data validation/reconciliation, SQL, Python, PostgreSQL, MySQL, Odoo, REST APIs, Make (Integromat), Power BI, Django, FastAPI, Git/GitLab/GitHub, CI/CD, LLM tools
 
 ## Files
-- `index.html` — page content
-- `style.css` — responsive dark theme styling
+- `index.html` — portfolio content
+- `style.css` — responsive dark theme
 - `script.js` — mobile navigation and footer year
 
-## Before publishing
-1. Replace `YOUR_EMAIL@example.com` in `index.html` with your email address.
-2. Replace the LinkedIn link with your exact profile URL.
-3. Add a real profile photo if you want one (the current design uses initials).
-4. Review the project descriptions and keep only work you are comfortable sharing publicly.
+## Before sharing
+1. Add your exact LinkedIn profile URL in `index.html`.
+2. Optionally add a professional photo; the current hero card uses initials.
+3. Review the public project descriptions and remove anything confidential.
 
 ## Publish with GitHub Pages
-1. Create a public repository named `portfolio` (or `My-Portfolio`).
-2. Upload all three website files and this README to the repository root.
-3. Open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select **main** and **/(root)**, then press **Save**.
-6. GitHub will show your live website URL after deployment.
-
-You do not need to buy a domain. GitHub Pages provides a free `github.io` address.
+Upload these files to your repository. In **Settings → Pages**, choose **Deploy from a branch**, select **main** and **/(root)**, then save.
