@@ -1,25 +1,17 @@
-# Nehal Gajjar — Data Migration Engineer Portfolio
+# Nehal Gajjar — Software Engineer Portfolio
 
 Responsive personal portfolio built with HTML, CSS and JavaScript.
 
-## Resume-aligned profile
-- Data Migration Engineer | SQL | Python | Odoo Developer
-- Ahmedabad, Gujarat, India
-- 3+ years of professional experience
-- Aktiv Software: Software Engineer (Dec 2024–Present)
-- Ascetic Business Solutions LLP: Junior Software Engineer (Dec 2022–Dec 2024)
-- Creart Solutions Pvt Ltd: Python Intern (2021–2022)
-- Skills: Data mapping, ETL, data validation/reconciliation, SQL, Python, PostgreSQL, MySQL, Odoo, REST APIs, Make (Integromat), Power BI, Django, FastAPI, Git/GitLab/GitHub, CI/CD, LLM tools
-
-## Files
+## Included files
 - `index.html` — portfolio content
 - `style.css` — responsive dark theme
 - `script.js` — mobile navigation and footer year
+- `powerbi-dashboard.png` — Power BI dashboard screenshot supplied for the project card
+- `Nehal_Gajjar_Data_Migration_Resume.pdf` — resume PDF currently supplied
 
-## Before sharing
-1. Add your exact LinkedIn profile URL in `index.html`.
-2. Optionally add a professional photo; the current hero card uses initials.
-3. Review the public project descriptions and remove anything confidential.
+## Before publishing
+1. Replace the LinkedIn button destination in `index.html` with your exact LinkedIn profile URL.
+2. If you want the download button to use `Nehal_Gajjar_Odoo_Developer.pdf`, upload that exact Odoo Developer resume PDF and update the button href. The supplied PDF is titled Data Migration Resume, so this package keeps its filename accurate.
 
-## Publish with GitHub Pages
-Upload these files to your repository. In **Settings → Pages**, choose **Deploy from a branch**, select **main** and **/(root)**, then save.
+## GitHub Pages
+Upload all files to the repository root. In **Settings → Pages**, choose **Deploy from a branch**, select **main** and **/(root)**, then save.
